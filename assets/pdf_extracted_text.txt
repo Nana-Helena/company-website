@@ -1,0 +1,216 @@
+================================================================================
+中文公司简介 (company-intro-cn.pdf)
+================================================================================
+
+--- 第2页 ---
+1.1 公司概况
+北京智芯微电子科技有限公司成立于2010年，注册资本64.1亿元，办公、实验、生产场地面积
+约11万平米，设有工业芯片研发、实验、生产基地，3个科研机构、5个事业部、9家分子公司，员
+工总数近4000人。
+国家高新技术企业、国家技术创新示范企业、国家企业技术中心、国家地方联合工程研究中心，
+国家规划布局内重点集成电路设计企业，获评国务院国资委“创建世界一流专业领军示范企业”和
+“科改示范企业”，连续九年被评为“中国十大集成电路设计企业”，是国内最大的工业芯片设计
+企业。
+工业芯片研发基地 芯片研发实验基地 芯片生产实验基地
+P2
+--- 第3页 ---
+1.2 人才队伍
+n 2018年建成院士专家工作站，瞄准卡脖子核心技术，与10余名院士及业内顶级专家，共同开展技
+术攻关。
+n 拥有国家“百千万人才工程”国家级专家（2020年获评），政府特贴专家，中国密码学会密码芯
+片专家、世界知名失效分析专家。
+n 科研队伍总人数2000余人。
+院士
+领域专家
+基础研究 9% 芯片设计 36%
+科研核心团队
+构建了“金字塔型”人才队伍
+应用开发 52% 检验检测 3%
+P3
+--- 第4页 ---
+1.3 研发实验环境
+为提升产品可靠性，建成一流软硬件研发环境，建立了从芯片设计分析、流片工艺、封装与材料
+、检验检测到应用的全流程实验分析平台。同时，实验室面向社会开放，为350余家客户提供了设计
+与工艺协同、可靠性设计、封装与材料和检测及评价服务。
+比较项 通用芯片 工业芯片 资质名称 主管单位 批复年份
+应用温度 -20℃~85 ℃ -50℃~150℃ 国家市场监
+国家工业芯片质量检验检测中心 2022年
+督管理总局
+其他应用 户外高湿、强盐雾、覆冰雪、低气
+无特殊应用环境
+环境 压等
+工业（电力芯片）质量评价实验室 工信部 2021年
+动态抗瞬态电磁干扰：
+电磁干扰 人体静电：2kV 纳秒级群脉冲：2kV
+微秒级群脉冲：60V 能源互联网智能终端核心芯片可靠性技术
+国家发改委 2019年
+国家地方联合工程研究中心
+7*24小时，超过15年
+寿命要求 5年
+连续运行
+国家电网公司实验室电力芯片可靠性技术 国家电网 2022年/
+实验室 公司 2016年
+安全性 少数产品有要求 满足工业信息安全要求
+大规模芯片现场应用失效率<百万
+规模一致 大规模芯片现场应用失 北京市电力高可靠性集成电路设计 北京市科学
+分之一，关键产品要求“0”失效 2015年
+性要求 效率<千分之三 工程技术研究中心 技术委员会
+率
+P4
+--- 第5页 ---
+1.4 科研成果
+荣获国家科技进步二等奖1项、中国专利金奖1项、中国专利银奖2项、中国专利优秀奖7项，专
+利授权2006项。获国资委第四届中央企业熠星创新创意大赛一等奖。
+荣获上海市技术发明一等奖、北京市科学技术一等奖、重庆市科学技术一等奖、湖南省科技进
+步一等奖等省部级奖励92项，中国电子学会科学技术进步一等奖等行业级奖励175项，国家电网公司
+技术发明一等奖等公司级奖励57项。
+P5
+--- 第6页 ---
+1.5 生产制造
+为支撑芯片产品的推广应用，投资建设了安全、传感、射频识别、主控、通信5大类产线，在北京、
+深圳建成了一流的全产品形态的芯片、模块、装置生产基地，其中芯片产能2.6亿片/年，模块产能
+7000万套/年，装置产能400万台套/年，实现芯片生产发行、模组/模块/装置的加工生产等供应链自
+主可控，确保产品稳定供货。深圳生产基地获得工信部“国家级绿色工厂”授牌 、中国电子技术标准
+化研究院“智能制造能力成熟度三级”评估。
+北京芯片发行基地 深圳模块生产基地
+P6
+--- 第7页 ---
+1.6 产品应用
+产品广泛应用于电力发、输、变、配、用、调度各环节，并推广至轨道交通、汽车电子、石油石
+化等其它工业领域，累计销售各类芯片超 50亿颗。业务范围覆盖中国 34个省/市/自治区，亚、欧、
+非、南美洲近 100个国家和地区，经历了极寒、极热、高湿、高盐雾、强电磁干扰等恶劣工作环境
+的考验，可靠性达到国际汽车电子领域领先水平。
+P7
+--- 第8页 ---
+谢 谢
+ß
+铸 造 工 业 最 强 芯
+
+================================================================================
+英文公司简介 (company-intro-en.pdf)
+================================================================================
+
+--- 第2页 ---
+1.1 Company Overview
+Beijing SmartChip Microelectronics Co., Ltd. was established in 2010 with a registered capital of RMB 6.41 billion. The company
+operates approximately 110,000 square meters of office, laboratory, and manufacturing facilities. SmartChip has established a
+comprehensive industrial chip innovation system integrating research, testing, and manufacturing, supported by 3 research
+institutes, 5 business divisions, 9 subsidiary companies. The company employs nearly 4,000 professionals.
+SmartChip is recognized as The company has been awarded the titles of “World-Class
+• National High-Tech Enterprise Specialized Leading Enterprise” and “Technology Reform
+• National Technology Innovation Demonstration Enterprise Demonstration Enterprise” by the State-owned Assets
+• National Enterprise Technology Center Supervision and Administration Commission (SASAC). For nine
+• National-Local Joint Engineering Research Center consecutive years, SmartChip has been ranked among the Top 10
+• Key IC Design Enterprise under China’s National IC Industry IC Design Companies in China, and is currently China’s largest
+Plan. industrial chip design company.
+Chip R&D Center Chip Testing Laboratory Chip Production Base
+P2
+--- 第3页 ---
+1.2 Talents Team
+n In 2018, SmartChip established an Academician & Expert Workstation to advance research on critical core
+technologies. The company collaborates with more than 10 academicians and leading industry experts on joint
+technology development.
+n The team includes national experts from the National "Hundred-Thousand-Ten Thousand Talent Project"
+(awarded in 2020), government special allowance experts, experts from the Chinese Association for Cryptologic
+Research, and world-renowned failure analysis experts.
+n Total R&D personnel: over 2,000.
+Academician
+Domain Experts
+Basic Research 9% Chip Design 36%
+Core R&D Team
+Pyramid-structured Innovation Team
+App Development 52% Testing & Inspection 3%
+P3
+--- 第4页 ---
+1.3 R&D and Testing Environment
+To enhance product reliability, we have established a world-class integrated hardware R&D environment and
+built a full-process laboratory analysis platform covering chip design analysis, wafer fabrication processes,
+packaging and materials testing, and application verification. Meanwhile, the laboratory is open to external
+partners, providing design and process collaboration, reliability engineering, packaging and materials
+evaluation, as well as testing and assessment services to more than 350 customers.。
+General-Purpose Supervising
+Item Industrial-Grade Chips Certification Year
+Chips Authority
+Operating
+-20℃~85 ℃ -50℃~150℃ State
+Temperature National Industrial Chip Quality Inspection and
+Administration for 2022
+Testing Center
+Market Regulation
+No special Outdoor high temperature, strong
+Environmenta
+environmental magnetic fields, rain/snow exposure, low
+l Conditions
+requirements air pressure, etc. Industrial (Power-Chip) Quality Evaluation
+MIIT 2021
+Laboratory
+Electromagne Dynamic anti-interference capability:
+Human-body ESD:
+tic 2 kV Nanosecond surge：2kV National-Local Joint Engineering Research Center
+Interference Microsecond surge：60V for Reliability Technology of Core Chips for Energy NDRC 2019
+Internet Intelligent Terminals
+Lifetime
+5 years 7×24 continuous operation, over 15 years
+Requirement
+State Grid Laboratory for Reliability Technology of 2022/
+SGCC
+Power Chips 2016
+Required only for Must comply with industrial information
+Security
+some products security requirements
+Beijing Municipal
+Large-scale Field failure rate: Large-scale field application failure rate: ≤ Beijing Engineering Research Center for High- Science &
+Consistency ≤ 0.1% 1 ppm Reliability IC Design in Power Applications Technology 2015
+Requirement Critical products require zero failure Commission
+P4
+--- 第5页 ---
+1.4 Scientific and Technological Achievements
+The company has received:
+• 92 provincial and ministerial-level awards, including
+• 1 Second Prize of the National Science and
+Technology Progress Award • Shanghai Technology Invention First Prize
+• 1 China Patent Gold Award • Beijing Science and Technology First Prize
+• 2 China Patent Silver Awards • Chongqing Science and Technology First Prize
+• 7 China Patent Excellence Awards • Hunan Provincial Science and Technology Progress First Prize
+• 2,006 authorized patents • 175 industry-level awards, including the China Institute of
+Electronics Science and Technology Progress First Prize
+• First Prize in the 4th Central SOE Innovation
+and Creativity Competition organized by • 57 corporate-level awards, including the State Grid
+Corporation of China Technology Invention First Prize
+SASAC.
+P5
+--- 第6页 ---
+1.5 Manufacturing
+To support the large-scale deployment of chip products,
+the company has established five major production lines,
+including Security, Sensing, RF Identification, Master
+Control, and Communication. Leading chip, module, and
+device manufacturing bases have been built in Beijing and
+Shenzhen.
+Production Capacity includes:
+• Chip production capacity: 260 million units per year
+• Module production capacity: 70 million units per year Beijing Chip Launching Base
+• Device production capacity: 4 million units per year
+These facilities enable end-to-end supply chain control,
+covering chip release, module manufacturing, and device
+assembly, ensuring stable and reliable product supply.
+The Shenzhen manufacturing base has been awarded:
+• “National Green Factory” by the Ministry of Industry
+and Information Technology
+• Level-3 Intelligent Manufacturing Capability Maturity
+certification by the China Electronics Standardization
+Shenzhen Chip Manufacturing Base
+Institute.
+P6
+--- 第7页 ---
+1.6 Business Landscape
+Our portfolio spans the full spectrum of utility-scale power operations and has been successfully integrated into
+rail transit and automotive-grade electronics. Boasting a global install base of 5+ billion units, our technology
+operates across 100 countries. These chips are field-proven in hostile environments (extreme thermal cycling, high
+humidity, and EMI), achieving a reliability benchmark that aligns with leading international automotive-grade
+specifications.
+P7
+--- 第8页 ---
+Thanks
+ß
+铸 造 工 业 最 强 芯
